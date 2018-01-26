@@ -8,6 +8,9 @@ Alt+f one word forward
 C+t swap characters
 Alt+t swap words
 
+C+h delete character back
+C+d delete next character
+
 C+w delete to the previous white space
 Alt+d delete next word
 
