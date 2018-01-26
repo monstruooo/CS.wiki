@@ -7,10 +7,12 @@ Alt+f one word forward
 
 C+t swap characters
 Alt+t swap words
+
 C+w delete to the previous white space
+Alt+d delete next word
 
 C+y paste
-c+y (once) Alt+Y until the next deleted word you need
+Alt+y until the next deleted word you need. You need first paste with c+y, and then keep rotating the ring with Alt+y until you hit the word you are looking for 
 
 c+- Undo
 ```
