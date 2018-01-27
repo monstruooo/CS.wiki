@@ -1,26 +1,27 @@
 ```
-C+a to the beginning of the line
-C+e to the end of line
+Ctrl + a to the beginning of the line
+Ctrl + e to the end of line
+Ctrl + xx – move between start of command line and current cursor position (and back again)
 
-Alt+b One word back
-Alt+f one word forward 
+Alt + b One word back
+Alt + f one word forward 
 
-C+t swap characters
-Alt+t swap words
+Ctrl + t swap characters
+Alt + t swap words
 
-C+h delete character back
-C+d delete next character
+Ctrl + h delete character back
+Ctrl + d delete next character
 
-C+w delete to the previous white space
-Alt+d delete next word
+Ctrl + w delete to the previous white space
+Alt + d delete next word
 
-C+y paste
-Alt+y until the next deleted word you need. You need first paste with c+y, and then keep rotating the ring with Alt+y until you hit the word you are looking for 
+Ctrl + y paste
+Alt + y until the next deleted word you need. You need first paste with c+y, and then keep rotating the ring with Alt+y until you hit the word you are looking for 
 
-c+- Undo
-Alt+r Restore the entire line (If you started from a history command)
+ctrl + - Undo
+Alt + r Restore the entire line (If you started from a history command)
 
-Alt+[0-9] Repeat the command that follows [0-9] times
+Alt + [0-9] Repeat the command that follows [0-9] times
 
-Esc+# escape the entire line
+Esc + # escape the entire line
 ```
