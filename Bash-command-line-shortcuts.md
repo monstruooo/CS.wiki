@@ -18,4 +18,8 @@ C+y paste
 Alt+y until the next deleted word you need. You need first paste with c+y, and then keep rotating the ring with Alt+y until you hit the word you are looking for 
 
 c+- Undo
+
+Alt+[0-9] Repeat the command that follows [0-9] times
+
+Esc+# escape the entire line
 ```
