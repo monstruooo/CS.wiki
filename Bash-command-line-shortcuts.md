@@ -24,4 +24,6 @@ Alt + r Restore the entire line (If you started from a history command)
 Alt + [0-9] Repeat the command that follows [0-9] times
 
 Esc + # escape the entire line
+
+Ctrl + s Search history forward. Run stty -ixon to disable tty flow control 
 ```
