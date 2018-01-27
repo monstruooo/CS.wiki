@@ -9,6 +9,9 @@ Alt + f one word forward
 Ctrl + t swap characters
 Alt + t swap words
 
+Ctrl + k – delete from cursor to the end of the command line.
+Ctrl + u – delete from cursor to the start of the command line.
+
 Ctrl + h delete character back
 Ctrl + d delete next character
 
