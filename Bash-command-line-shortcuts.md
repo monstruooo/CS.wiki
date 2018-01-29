@@ -29,4 +29,11 @@ Alt + [0-9] Repeat the command that follows [0-9] times
 Esc + # escape the entire line
 
 Ctrl + s Search history forward. Run stty -ixon to disable tty flow control 
+
+Put this in your ~/.inputrc
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+"\C-p": history-search-backward
+"\C-n": history-search-forward
+Type something, then pressing Ctrl-p(or Ctrl-n) will initiate the search in the history with the already typed text as prefix
 ```
