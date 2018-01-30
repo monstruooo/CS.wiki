@@ -1,4 +1,4 @@
-
+```
 Ctrl + a to the beginning of the line
 Ctrl + e to the end of line
 Ctrl + xx – move between start of command line and current cursor position (and back again)
@@ -28,7 +28,8 @@ Alt + [0-9] Repeat the command that follows [0-9] times
 
 Esc + # escape the entire line
 
-Ctrl + s Search history forward. Run stty -ixon to disable tty flow control. You can put this command into .bashrc
+Ctrl + s Search history forward. Run stty -ixon to disable tty flow control. 
+You can put this command into .bashrc
 
 Put this in your ~/.inputrc
 "\e[A": history-search-backward
@@ -36,3 +37,4 @@ Put this in your ~/.inputrc
 "\C-p": history-search-backward
 "\C-n": history-search-forward
 Type something, then pressing Ctrl-p(or Ctrl-n) will initiate the search in the history with the already typed text as prefix
+```
