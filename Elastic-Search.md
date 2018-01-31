@@ -7,14 +7,14 @@ When you shut down a node, the allocation process will immediately try to replic
 causing a lot of wasted I/O. This can be avoided by disabling allocation before shutting down a node:
 ```
 host=localhost:9200
-curl -XPUT -H'Content-Type: application/json' http://$host/_cluster/settings -d '{"persistent": {"cluster.routing.allocation.enable": "none"}}'
+curl -XPUT -H'Content-Type: application/json' http://$host/_cluster/settings?pretty=true -d '{"persistent": {"cluster.routing.allocation.enable": "none"}}'
 ```
 Step 2: Perform a synced flush
 Shard recovery will be much faster if you stop indexing and issue a synced-flush request:
 ```
-curl -XPOST -H'Content-Type: application/json' http://$host/_flush/synced
+curl -XPOST -H'Content-Type: application/json' http://$host/_flush/synced?pretty=true
 ```
 Step 3: after the restart is done, enable shard allocation again:
 ```
-curl -XPUT -H'Content-Type: application/json' http://$host/_cluster/settings -d '{"persistent": {"cluster.routing.allocation.enable": "all"}}'
+curl -XPUT -H'Content-Type: application/json' http://$host/_cluster/settings?pretty=true -d '{"persistent": {"cluster.routing.allocation.enable": "all"}}'
 ```
