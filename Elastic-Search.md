@@ -6,7 +6,7 @@ Step 1: Disable shard allocation:
 When you shut down a node, the allocation process will immediately try to replicate the shards that were on that node to other nodes in the cluster,
 causing a lot of wasted I/O. This can be avoided by disabling allocation before shutting down a node:
 ```
-host=search-hotnode-xen-0901.c09.cynet:9200
+host=localhost:9200
 
 curl -XPUT http://$host/_cluster/settings -d '{"persistent": {"cluster.routing.allocation.enable": "none"}}'
 ```
