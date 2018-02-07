@@ -28,8 +28,9 @@ Alt + [0-9] Repeat the command that follows [0-9] times
 
 Esc + # escape the entire line
 
-Ctrl + s Search history forward. Run stty -ixon to disable tty flow control. 
-You can put this command into .bashrc
+Ctrl + s Search history forward * 
+* Run stty -ixon to disable tty flow control. 
+* You can put this command into .bashrc
 
 Put this in your ~/.inputrc
 "\e[A": history-search-backward
