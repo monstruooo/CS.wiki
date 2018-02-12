@@ -16,6 +16,7 @@ Ctrl + h delete character back
 Ctrl + d delete next character
 
 Ctrl + w delete to the previous white space
+Alt + Backspace delete previous word
 Alt + d delete next word
 
 Ctrl + y paste
