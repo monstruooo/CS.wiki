@@ -2,7 +2,7 @@
 
 --- Host names in records of the last day
 
-```cmd='SHOW TAG VALUES FROM system WITH KEY=host WHERE time > now() - 1d'
-
+```
+cmd='SHOW TAG VALUES FROM system WITH KEY=host WHERE time > now() - 1d'
 influx -database chronos -execute "$cmd"
 ```
