@@ -4,4 +4,5 @@
 
 ```cmd='SHOW TAG VALUES FROM system WITH KEY=host WHERE time > now() - 1d'
 
-influx -database chronos -execute "$cmd"```
+influx -database chronos -execute "$cmd"
+```
