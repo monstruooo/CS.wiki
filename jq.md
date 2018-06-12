@@ -1,5 +1,6 @@
 ```
-[osvadkovsky@lab1 blue]$  jq '  .run_list = .run_list + ["recipe[saas-rsyslog8-forward]"] ' wn2.blue.websaas.rnd.qa.json
+[osvadkovsky@lab1 blue]$  \
+jq '.run_list = .run_list + ["recipe[saas-rsyslog8-forward]"]' wn2.blue.websaas.rnd.qa.json
 {
   "chef_environment": "color",
   "name": "wn2.blue.websaas.rnd.qa",
