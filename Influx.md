@@ -1,0 +1,1 @@
+influx -database chronos -execute show databases
