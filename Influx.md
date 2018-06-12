@@ -1,6 +1,7 @@
 Running command from CLI
-```influx -database chronos -execute show databases```
-
+```
+influx -database chronos -execute show databases
+```
 Host names in records of the last day
 
 ```
