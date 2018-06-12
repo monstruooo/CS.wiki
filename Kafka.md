@@ -6,6 +6,6 @@ watch -d -n 1 'echo saas.raw.{dns,webnode,rsyslogstats,sinkhole} | xargs -n 1 /o
 
 date ; /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:6667 --topic saas.raw.webnode --partition 2  | egrep -m 2 c21 ; date
 
-/opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:6667 --topic saas.raw.webnode --partition 2
+/opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:6667 --topic saas.raw.webnode --partition 0
 
-/opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:6667 --topic saas.raw.webnode --partition 2 --offset 502265 --max-messages 1
+/opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:6667 --topic saas.raw.webnode --partition 1 --offset 502265 --max-messages 1
